@@ -1,4 +1,4 @@
-# SocketDesk — Sistema Distribuido di Messaggistica Aziendale
+# SocketDesk — Sistema Distribuito di Messaggistica Aziendale
 
 **SocketDesk** è un'applicazione distribuita in **Java** che simula un sistema di scambio di messaggi interno per la comunicazione tra i membri di un'azienda. Il progetto implementa un'architettura **client-server a tre livelli (3-Tier)** basata su **microservizi indipendenti** comunicanti tramite **Socket TCP multithreading** e persistenti su database relazionale **MySQL**.
 
